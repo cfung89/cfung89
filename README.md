@@ -34,7 +34,7 @@ I am a Software Engineering Student at McGill University with a passion to learn
 
 ## Portfolio
 
-### Applications
+### Projects
 
 - Fashion Store: E-commerce platform written using a Java Springboot backend and React on the frontend. Built in the scope of ECSE 321 - Introduction to Software Engineering at McGill University, taught by Prof. Katrina S. Poulin.
 - [Game of Life ARMv7](https://github.com/cfung89/game_of_life_armv7): Implementation of Conway's Game of Life for a ARMv7 DE1-SoC board written in C and ARMv7 assembly. Built in the scope of ECSE 324 - Computer Organization at McGill University, taught by Prof. Brett H. Meyer.
